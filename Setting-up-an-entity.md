@@ -2,7 +2,8 @@
 
 Each entity that wishes to participate in the conversation system should have at least the `Dialogue` component. The `Dialogue` component provides some basic information about the entity to the conversation system, such as the entity's `SpeakerTag` and `Display Name`.
 
-![image](https://github.com/BytesOfPiDev/Conversation/assets/47983418/81b2c391-ebcd-4a0b-a4e5-17a36b5c669f)
+![image](https://github.com/BytesOfPiDev/Conversation/assets/47983418/2c869c45-fb60-49a7-b693-f48ffc5f4ae9)
+
 
 # Conversation Asset Ref Component
 
