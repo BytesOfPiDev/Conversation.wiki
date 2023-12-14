@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 1. [Register the gem](https://docs.o3de.org/docs/user-guide/project-config/register-gems/) with your engine.
 2. [Add the gem](https://docs.o3de.org/docs/user-guide/project-config/add-remove-gems/) to your project.
