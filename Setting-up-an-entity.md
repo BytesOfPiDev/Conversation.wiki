@@ -1,5 +1,3 @@
-## Setting up an entity
-
 ### Dialogue Component
 
 Each entity that wishes to participate in the conversation system should have at least the `Dialogue` component. The `Dialogue` component provides some basic information about the entity to the conversation system, such as the entity's `SpeakerTag` and `Display Name`.
