@@ -1,2 +1,4 @@
-# DialogueComponentConfig
+# Dialogue Component Config
+
+# Dialogue Component
 
